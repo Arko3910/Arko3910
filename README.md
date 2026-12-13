@@ -1,52 +1,54 @@
 <h1 align="center">Asifuzzaman Arko</h1>
-<h3 align="center">Automation Expert | AI Developer | Automation Strategist | Founder, ARK OTOMATION</h3>
-
----
-
-### 👨‍💻 About Me
-
-- 🇧🇩 Based in Bangladesh, working globally with clients
--  Focused on building intelligent automation systems that solve real business problems
--  Self-taught in AI, LLMs, LangChain, and Vector DBs
--  Professional experience in international sales, lead generation, and call center operations
--  Founder of [ARK OTOMATION](https://arkotomation.com/) — specializing in workflow automation for service-based industries like MedSpas, Dental Clinics, and Beauty Clinics
-
-
----
-
-### 🧰 Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,scikit-learn,langchain,javascript,nodejs,react,html,css,git,github,vscode,linux" />
-</p>
-
----
-
-### 🔬 Core Focus Areas
-
--  Custom AI Assistants using LLM + Vector Store architecture   
--  AI-Powered Appointment Booking + Reminder Automations  
--  CRM & Reputation Management for Clinics and Salons  
--  End-to-end Automation Design: from lead capture to client retention  
-
----
-
-### 🌍 Connect With Me
-
--  Website: [arkotomation.com](https://arkotomation.com/)  
--  LinkedIn: [Asifuzzaman Arko](https://www.linkedin.com/in/asifuzzaman-arko-94800a277/)  
--  Instagram: [@asifuzzaman_arko](https://www.instagram.com/asifuzzaman_arko/)  
--  Twitter/X: [@Arko_3910](https://x.com/Arko_3910)  
--  Facebook: [md.arko.127](https://www.facebook.com/md.arko.127)  
--  portfolio: https://asifuzzamanarko.crd.co/
----
-
-### 🧭 Professional Vision
-
-> “Build systems that solve problems at scale. Make automation the engine of modern business. Lead with precision, strategy, and execution.”
-
----
+<h3 align="center">AI Engineer · LLM Applications · RAG · AI Agents</h3>
 
 <p align="center">
-  Let's engineer the future — one intelligent system at a time.
+  <a href="https://huggingface.co/Arko3910"><img src="https://img.shields.io/badge/🤗%20Hugging%20Face-Arko3910-yellow" /></a>
+  <a href="https://www.linkedin.com/in/asifuzzaman-arko-94800a277/"><img src="https://img.shields.io/badge/LinkedIn-Asifuzzaman%20Arko-0A66C2?logo=linkedin" /></a>
+  <a href="https://arkotomation.com/"><img src="https://img.shields.io/badge/Founder-ARK%20OTOMATION-111827" /></a>
+  <img src="https://img.shields.io/badge/Based%20in-Dhaka%2C%20Bangladesh-006A4E" />
 </p>
+
+---
+
+### 👨‍💻 About me
+
+I build production LLM systems: retrieval-augmented chatbots, multi-step research agents, document and vision pipelines, and the APIs that put them in front of real users.
+
+- 🧠 **Focus:** RAG, AI agents, LLM evaluation and guardrails, multilingual (Bengali + English) NLP
+- 🚀 **Ship to production:** FastAPI / Django backends, Docker, Hugging Face Spaces, Supabase
+- 🏢 **Founder of [ARK OTOMATION](https://arkotomation.com/)**, delivering AI assistants and automation for service businesses
+- 📍 Dhaka, Bangladesh · working with clients globally
+
+---
+
+### 🔬 Featured projects
+
+| Project | What it does | Stack | Demo |
+|---|---|---|---|
+| [Multi-Source Research Agent](https://github.com/Arko3910/Multi-Source_Research_Agent) | Agent that searches several sources, synthesizes a cited answer and handles follow-up questions | LangChain · Groq · FAISS · Gradio | [🤗 Space](https://huggingface.co/spaces/Arko3910/Multi-Source_Research_Agent) |
+| [Medical Policy RAG Chatbot](https://github.com/Arko3910/-Rag_Medical_policy_chatbot) | Upload policy PDFs, ask questions, keep per-session chat history over a REST API | FastAPI · FAISS · Groq · Docker | [🤗 Space](https://huggingface.co/spaces/Arko3910/Rag_Medical_policy_chatbot) |
+| [Bengali RAG](https://github.com/Arko3910/Bengali_Rag_Project) | Question answering over Bengali textbooks in Bengali and English | RAG · multilingual embeddings · Gradio | [🤗 Space](https://huggingface.co/spaces/Arko3910/RAG_Project) |
+| [RAG Chatbot Backend 2.0](https://github.com/Arko3910/RAG_Project_2.0) | Django REST backend with JWT auth, chat history and a FAISS RAG pipeline | Django REST · FAISS · PostgreSQL | |
+| [AI Homework Grader](https://github.com/Arko3910/AI-Homework-Checker) | Grades answers from PDFs, images or text and writes teacher-style feedback | Groq · PyMuPDF · Tesseract OCR · Gradio | [🤗 Space](https://huggingface.co/spaces/Arko3910/home_work_checker) |
+| [Study Assistant](https://github.com/Arko3910/study-assistant) | Reads student data and detects learning gaps | Python · LLMs · Gradio | [🤗 Space](https://huggingface.co/spaces/Arko3910/Study_Assistant) |
+| [Stock Price Forecasting](https://github.com/Arko3910/Stock-market-prediction-) | Time-series forecasting of stock prices | Python · ML · Jupyter | [🤗 Space](https://huggingface.co/spaces/Arko3910/Stock_prediction_model) |
+
+---
+
+### 🧰 Tech stack
+
+**AI / ML:** LangChain · RAG · AI agents · FAISS · vector databases · OpenAI / Claude / Gemini / Groq APIs · Hugging Face · PyTorch · TensorFlow · scikit-learn · OCR
+
+**Backend & deployment:** Python · FastAPI · Django REST · Gradio · Docker · Supabase / PostgreSQL · Git
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,fastapi,django,docker,postgres,supabase,js,ts,react,git,linux" />
+</p>
+
+---
+
+### 🌍 Connect
+
+[Website](https://arkotomation.com/) · [LinkedIn](https://www.linkedin.com/in/asifuzzaman-arko-94800a277/) · [Hugging Face](https://huggingface.co/Arko3910) · [X / Twitter](https://x.com/Arko_3910) · [Instagram](https://www.instagram.com/asifuzzaman_arko/) · [Portfolio](https://asifuzzamanarko.crd.co/)
+
+<p align="center"><i>Turning LLMs into systems that work in production.</i></p>
